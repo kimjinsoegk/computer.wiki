@@ -66,7 +66,7 @@ CPU는 L1 → L2 → L3 순으로 데이터를 찾고, 없으면 RAM에서 읽�
 +소프트웨어는 명령어와 데이터의 집합체이다.
 
 ## Fetch(인출)
-<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/4a3c9a5a-4f90-4782-91db-6b25dfd80883" />
+<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/09801a64-0d27-4124-87da-970802d28111" />
 
 인출과정
 1. PC에 가져와야 할 메모리 주소가 있다.
@@ -74,7 +74,7 @@ CPU는 L1 → L2 → L3 순으로 데이터를 찾고, 없으면 RAM에서 읽�
 3. MAR은 주소에 있는 값을 가져와 MBR에 저장한다.
 
 ## Decode(해석)
-<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/cc2b7778-8852-46af-b3d2-bcf561a721a2" />
+<img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/a1bf27cb-d93e-4c9f-9ccc-782db29a8c39" />
 
 해석과정
 LOAD[10] 시작
