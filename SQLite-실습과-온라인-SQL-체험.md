@@ -12,6 +12,11 @@
 
 # 과제 2
 
+
+<img width="983" height="594" alt="image" src="https://github.com/user-attachments/assets/6754cfac-326c-4faf-8fe2-12695cd4839b" />
+
+위 사진은 실습환경
+
 <!--StartFragment-->
 단계 | SQL 명령어 | 실행 목적
 -- | -- | --
