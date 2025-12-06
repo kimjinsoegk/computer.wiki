@@ -65,3 +65,17 @@ B-4. 데이터 삭제 (DELETE) | DELETE FROM mysql_test_a WHERE id = 6; | 자신
 
 <img width="863" height="424" alt="image" src="https://github.com/user-attachments/assets/7a121553-765e-4d20-9d7d-bb7b975c76ab" />
 
+
+
+관계 스키마 vs 속성
+
+관계 스키마 : 데이터베이스에서 테이블의 구조를 정의한 것. 테이블 이름과 안에 포함된 속성들의 집합으로 표현됨. ex) 학생(학번 이름 학과) 여기서 학생은 관계 스키마.
+속성 : 관계 스키마 안에 포한된 개별 컬럼. 각 속성은 특정 값의 범위를 가짐. ex) 학번,이름,학과 등
+
+DROP VS DELETE
+
+DELETE : DML 명령어. 테이블 내의 데이터를 삭제함. 테이블 구조는 유지됨.
+DROP : DDL의 명령어. 테이블이 더 이상 존재하지 않음. DROPTABLE학생 -> 학생 테이블 자체가 삭제됨.
+
+- DELETE: 데이터만 삭제, 테이블은 남음.
+- DROP: 테이블 자체를 삭제, 데이터와 구조 모두 사라짐.
