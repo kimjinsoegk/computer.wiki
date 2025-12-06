@@ -29,11 +29,34 @@ A-2. 전체 조회 | SELECT * FROM mysql_test_a; | 테이블에 저장된 **모�
 
 <img width="881" height="435" alt="image" src="https://github.com/user-attachments/assets/f2b378e9-46e4-4d35-9526-116394eab4a1" />
 
-<img width="890" height="482" alt="image" src="https://github.com/user-attachments/assets/4f3449b2-6bc2-439f-becb-8789dc922296" />
+<!--StartFragment-->
+단계 | SQL 명령어 | 실행 목적 및 보고서 내용
+-- | -- | --
+B-1. 데이터 입력 (INSERT) | INSERT INTO mysql_test_a (id, firstname, lastname, email) VALUES (6, 'YourName', 'Test', 'yourname@email.com'); | 새로운 레코드(튜플)를 추가하고, SELECT *로 추가된 결과를 캡처합니다.
+<!--EndFragment-->
+
+<img width="1912" height="1023" alt="스크린샷 2025-12-06 214646" src="https://github.com/user-attachments/assets/10997261-4db7-4d44-9c71-674f4af22a91" />
+
+
+<!--StartFragment-->
+B-2. 데이터 수정 (UPDATE) | UPDATE mysql_test_a SET email = 'new_email@test.com' WHERE id = 1; | id가 1인 레코드의 이메일 주소를 수정하고, SELECT *로 수정된 결과를 캡처합니다.
+-- | -- | --
+<!--EndFragment-->
 
 <img width="875" height="410" alt="image" src="https://github.com/user-attachments/assets/07362660-ccf8-48dd-9dce-242ce34e0ddb" />
 
+<!--StartFragment-->
+B-3. 데이터 조회 (SELECT 조건) | SELECT firstname, email FROM mysql_test_a WHERE id >= 3; | 특정 조건(id가 3 이상)을 만족하는 데이터의 특정 속성(firstname, email)만 조회한 결과를 캡처합니다.
+-- | -- | --
+<!--EndFragment-->
+
 <img width="895" height="443" alt="image" src="https://github.com/user-attachments/assets/25c8003b-fecf-4b04-baad-c82242c7b0ec" />
+
+
+<!--StartFragment-->
+B-4. 데이터 삭제 (DELETE) | DELETE FROM mysql_test_a WHERE id = 6; | 자신이 삽입한 레코드를 삭제하고, SELECT *로 삭제된 최종 결과를 캡처합니다.
+-- | -- | --
+<!--EndFragment-->
 
 <img width="863" height="424" alt="image" src="https://github.com/user-attachments/assets/7a121553-765e-4d20-9d7d-bb7b975c76ab" />
 
